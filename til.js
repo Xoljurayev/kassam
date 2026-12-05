@@ -9,7 +9,10 @@
       reg: 'Registratsiya', reg_sub: 'Telefon raqam bilan ro‘yxatdan o‘tish', reg_bar: 'Ro‘yxatdan o‘tish',
       ham: 'Hamyon ochish', ham_sub: 'So‘m yoki dollar hamyon qo‘shish', ham_bar: 'So‘m yoki dollar hamyon',
       video: 'Video · 1:52', video_h: 'Video · 1:17', vcap: 'Video qo‘llanma ·', tez: 'Tez orada',
-      kanal: 'Telegram kanal', admin: 'Adminga murojaat', orqaga: 'Orqaga'
+      kanal: 'Telegram kanal', admin: 'Adminga murojaat', orqaga: 'Orqaga',
+      t_kassam: 'Kassam — Dastyor qo‘llanma', bolimlar: 'Bo‘limlar', kassam: 'Kassam', kassam_bar: 'Video qo‘llanmalar',
+      rem: 'REM', nasiya: 'Nasiya savdo', savdo: 'Savdo', v1: '1 ta video', v2: '2 ta video',
+      t_kirim: 'Hamyonga kirim qilish — Dastyor qo‘llanma', kir: 'Hamyonga kirim qilish', kir_sub: 'Bor pul, oylik va boshqa kirimlarni yozish', kir_bar: 'Bor pul, oylik va boshqa kirimlar', video_k: 'Video · 1:55'
     },
     kr: {
       t_home: 'Dastyor қўлланма', t_reg: 'Рўйхатдан ўтиш — Dastyor қўлланма', t_ham: 'Ҳамён очиш — Dastyor қўлланма',
@@ -17,7 +20,10 @@
       reg: 'Регистрация', reg_sub: 'Телефон рақам билан рўйхатдан ўтиш', reg_bar: 'Рўйхатдан ўтиш',
       ham: 'Ҳамён очиш', ham_sub: 'Сўм ёки доллар ҳамён қўшиш', ham_bar: 'Сўм ёки доллар ҳамён',
       video: 'Видео · 1:52', video_h: 'Видео · 1:17', vcap: 'Видео қўлланма ·', tez: 'Тез орада',
-      kanal: 'Телеграм канал', admin: 'Админга мурожаат', orqaga: 'Орқага'
+      kanal: 'Телеграм канал', admin: 'Админга мурожаат', orqaga: 'Орқага',
+      t_kassam: 'Kassam — Dastyor қўлланма', bolimlar: 'Бўлимлар', kassam: 'Kassam', kassam_bar: 'Видео қўлланмалар',
+      rem: 'REM', nasiya: 'Насия савдо', savdo: 'Савдо', v1: '1 та видео', v2: '2 та видео',
+      t_kirim: 'Ҳамёнга кирим қилиш — Dastyor қўлланма', kir: 'Ҳамёнга кирим қилиш', kir_sub: 'Бор пул, ойлик ва бошқа киримларни ёзиш', kir_bar: 'Бор пул, ойлик ва бошқа киримлар', video_k: 'Видео · 1:55'
     },
     ru: {
       t_home: 'Руководство Dastyor', t_reg: 'Регистрация — руководство Dastyor', t_ham: 'Открытие кошелька — руководство Dastyor',
@@ -25,7 +31,10 @@
       reg: 'Регистрация', reg_sub: 'Регистрация по номеру телефона', reg_bar: 'Как зарегистрироваться',
       ham: 'Открытие кошелька', ham_sub: 'Кошелёк в сумах или долларах', ham_bar: 'Сумы или доллары',
       video: 'Видео · 1:52', video_h: 'Видео · 1:17', vcap: 'Видеоинструкция ·', tez: 'Скоро',
-      kanal: 'Telegram-канал', admin: 'Написать админу', orqaga: 'Назад'
+      kanal: 'Telegram-канал', admin: 'Написать админу', orqaga: 'Назад',
+      t_kassam: 'Kassam — руководство Dastyor', bolimlar: 'Разделы', kassam: 'Kassam', kassam_bar: 'Видеоинструкции',
+      rem: 'REM', nasiya: 'Продажа в рассрочку', savdo: 'Продажи', v1: '1 видео', v2: '2 видео',
+      t_kirim: 'Пополнение кошелька — руководство Dastyor', kir: 'Пополнение кошелька', kir_sub: 'Наличные, зарплата и другие поступления', kir_bar: 'Наличные, зарплата и другие', video_k: 'Видео · 1:55'
     }
   };
   var HTML_LANG = { uz: 'uz', kr: 'uz-Cyrl', ru: 'ru' };

@@ -107,6 +107,11 @@ a { color: var(--kirim-toq); text-underline-offset: 3px; }
 .go svg { width: 18px; height: 18px; }
 .card-meta { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
 
+/* Home: Registratsiya stands alone, the app sections follow under their own heading */
+.cards.solo { padding-bottom: 8px; }
+.sec-h { margin: 18px 0 0; font-weight: 800; font-size: 1.25rem; line-height: 1.25; }
+.sec-cards { padding-top: 14px; }
+
 /* Guide page */
 .page { padding-block: 10px 34px; }
 .lead { margin: 14px 0 16px; color: var(--ink-soft); }
